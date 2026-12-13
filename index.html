@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free online PDF tools - merge, split, rotate, extract pages and convert images to PDF.">
+<title>SMART PDF TOOLS HUB</title><link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="logo">S</span> SMART PDF <b>TOOLS HUB</b></a><nav><a href="#tools">All tools</a><a href="#about">About</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">FREE ONLINE PDF TOOLS</div><h1>Everything you need to<br><span>work with PDF files.</span></h1><p>Simple, fast document tools that run in your browser. Your files stay on your device for the tools provided here.</p><a class="primary" href="#tools">Explore PDF tools ↓</a></section>
+<section class="search-wrap"><input id="search" type="search" placeholder="Search PDF tools..."></section>
+<section id="tools"><div class="section-head"><div><div class="eyebrow">TOOLBOX</div><h2>All PDF tools</h2></div><span class="count">8 browser tools</span></div>
+<div class="grid" id="toolGrid">
+<button class="card" data-tool="merge"><span class="ico">▤</span><strong>Merge PDF</strong><small>Combine multiple PDF files into one.</small></button>
+<button class="card" data-tool="split"><span class="ico">✂</span><strong>Split PDF</strong><small>Save each page as a separate PDF.</small></button>
+<button class="card" data-tool="extract"><span class="ico">⇱</span><strong>Extract pages</strong><small>Choose page numbers to keep.</small></button>
+<button class="card" data-tool="rotate"><span class="ico">↻</span><strong>Rotate PDF</strong><small>Rotate all pages by 90, 180 or 270°.</small></button>
+<button class="card" data-tool="images"><span class="ico">▧</span><strong>Images to PDF</strong><small>Convert JPG and PNG images to PDF.</small></button>
+<button class="card" data-tool="info"><span class="ico">ⓘ</span><strong>PDF information</strong><small>Check page count and document details.</small></button>
+<button class="card" data-tool="compress"><span class="ico">⇣</span><strong>Optimize PDF</strong><small>Resave PDF structure; may not reduce size.</small></button>
+<button class="card" data-tool="print"><span class="ico">▣</span><strong>Print PDF</strong><small>Open a PDF for printing from your device.</small></button>
+</div></section>
+<section class="workspace" id="workspace" hidden><div class="work-head"><div><div class="eyebrow">PDF WORKSPACE</div><h2 id="toolTitle">Select a tool</h2></div><button id="close" class="ghost">Close ✕</button></div>
+<div class="panel"><label class="drop" id="drop"><input id="files" type="file" multiple accept=".pdf,application/pdf,image/jpeg,image/png"><span class="upload-icon">↑</span><b>Choose files or drag them here</b><small id="acceptText">PDF files supported</small></label>
+<div id="fileList" class="file-list"></div><div id="options" class="options"></div><div class="actions"><button id="run" class="primary">Process files</button><button id="reset" class="ghost">Reset</button></div><div id="status" role="status"></div></div></section>
+<section id="about" class="about"><h2>Private by design</h2><p>These starter tools process files locally in your browser using PDF libraries. Do not close this tab while a file is processing. Advanced conversions such as high-fidelity PDF-to-Word, Excel, AI chat and OCR need additional engines or a secure backend.</p></section>
+</main><footer>© 2026 SMART PDF TOOLS HUB · Independent project, not affiliated with PDFgear.</footer>
+<script src="script.js"></script></body></html>
